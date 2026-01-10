@@ -9,3 +9,6 @@ router.post('/login', loginUser);
 router.route('/me').get(protect, getMe).put(protect, updateUserProfile);
 
 module.exports = router;
+
+
+
